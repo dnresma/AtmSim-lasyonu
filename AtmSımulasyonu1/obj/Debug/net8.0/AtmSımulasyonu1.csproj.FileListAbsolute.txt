@@ -1,0 +1,10 @@
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/bin/Debug/net8.0/AtmSımulasyonu1
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/bin/Debug/net8.0/AtmSımulasyonu1.dll
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/bin/Debug/net8.0/AtmSımulasyonu1.pdb
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.AssemblyInfoInputs.cache
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.AssemblyInfo.cs
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.csproj.CoreCompileInputs.cache
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.dll
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/refint/AtmSımulasyonu1.dll
+/Users/esma/Desktop/atm simülasyonu/AtmSımulasyonu1/obj/Debug/net8.0/AtmSımulasyonu1.pdb
